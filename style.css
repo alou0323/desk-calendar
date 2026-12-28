@@ -1,0 +1,11 @@
+body { margin: 0; background: #FFFDF6; color: #1F2933; line-height: 1.75;
+  font-family: "Microsoft JhengHei UI", "Microsoft JhengHei", "PingFang TC", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 48px 24px 24px; }
+h1 { color: #1B365D; font-size: 1.8rem; margin: 0 0 8px; }
+h2 { color: #1B365D; font-size: 1.2rem; margin: 36px 0 8px; padding-bottom: 4px;
+  border-bottom: 1px solid #E6E0CF; }
+.lead { color: #4A6572; margin-top: 0; }
+a { color: #1B5FA8; }
+ul { padding-left: 1.4em; }
+footer { max-width: 720px; margin: 0 auto; padding: 24px; color: #7A8088; font-size: 0.9rem;
+  border-top: 1px solid #E6E0CF; }
